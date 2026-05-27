@@ -1,16 +1,33 @@
-## Hi there 👋
+# Hi, I'm Esther 👋
 
-<!--
-**Daisy433-tech/Daisy433-tech** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## About Me
+I am an AI remote task specialist passionate about:
+- AI evaluation
+- Prompt engineering
+- Data annotation
+- Quality assurance
+- Online research
 
-Here are some ideas to get you started:
+## Currently Learning
+- Python
+- Git & GitHub
+- AI workflows
+- Automation basics
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Skills
+- Prompt Writing
+- AI Response Evaluation
+- Data Labeling
+- Research
+- Documentation
+- Spreadsheet Handling
+
+## Tools
+- ChatGPT
+- GitHub
+- Google Sheets
+- Excel
+- Notion
+
+## Goal
+To contribute to AI training and remote AI projects globally.
